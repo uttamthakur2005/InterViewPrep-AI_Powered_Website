@@ -1,0 +1,36 @@
+.site-back-button {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  gap: 7px;
+  padding: 0 10px;
+  border: 1px solid rgba(136, 190, 182, 0.16);
+  border-radius: 9px;
+  background: rgba(17, 26, 28, 0.45);
+  color: #b7c8c1;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 570;
+  cursor: pointer;
+  transition: color 150ms ease, border-color 150ms ease, background 150ms ease;
+
+  svg {
+    width: 17px;
+    height: 17px;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.7;
+  }
+
+  &:hover {
+    border-color: rgba(82, 216, 187, 0.34);
+    background: rgba(82, 216, 187, 0.07);
+    color: #72dfc4;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #52d8bb;
+    outline-offset: 3px;
+  }
+}

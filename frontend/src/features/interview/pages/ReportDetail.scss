@@ -1,0 +1,122 @@
+.report-detail-page {
+  min-height: 100vh;
+  padding: 0 24px 35px;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(28, 180, 145, 0.08), transparent 32rem),
+    #0b1113;
+  color: #eef6f3;
+
+  .report-detail-header,
+  .report-detail-content {
+    width: min(100%, 1000px);
+    margin-inline: auto;
+  }
+
+  .report-detail-header {
+    display: flex;
+    height: 72px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(136, 190, 182, 0.12);
+    animation: fade-in 420ms ease-out both;
+
+    nav {
+      display: flex;
+      gap: 18px;
+    }
+
+    .report-detail-header-start {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    nav a {
+      color: #a7b9b2;
+      font-size: 0.78rem;
+
+      &:hover {
+        color: #70dbc1;
+      }
+    }
+  }
+
+  .report-detail-brand {
+    color: #edf7f4;
+    font-size: 0.98rem;
+    font-weight: 720;
+    letter-spacing: -0.04em;
+
+    span {
+      color: #65d9bf;
+    }
+  }
+
+  .report-detail-content {
+    margin-top: 28px;
+    padding: clamp(18px, 3.5vw, 30px);
+    border: 1px solid rgba(136, 190, 182, 0.14);
+    border-radius: 17px;
+    background: rgba(17, 26, 28, 0.9);
+    animation: rise-in 500ms 70ms ease-out both;
+  }
+
+  .report-detail-state,
+  .report-detail-error {
+    color: #9aada7;
+    font-size: 0.83rem;
+    text-align: center;
+  }
+
+  .report-detail-error {
+    display: grid;
+    justify-items: center;
+    gap: 13px;
+    padding: 34px 12px;
+    color: #ffabb7;
+
+    a {
+      color: #70dbc1;
+      text-decoration: none;
+    }
+  }
+
+  @media (max-width: 480px) {
+    padding-inline: 15px;
+
+    .report-detail-header {
+      height: 65px;
+
+      nav a:first-child {
+        display: none;
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        font-size: 0.7rem;
+      }
+    }
+
+    .report-detail-header-start {
+      gap: 8px;
+    }
+
+    .report-detail-brand {
+      font-size: 0.8rem;
+    }
+
+    .report-detail-header .site-back-button {
+      min-height: 32px;
+      gap: 4px;
+      padding-inline: 7px;
+      font-size: 0.69rem;
+    }
+
+    .report-detail-content {
+      margin-top: 17px;
+    }
+  }
+}
